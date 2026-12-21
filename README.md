@@ -5,13 +5,13 @@ Estas herramientas han sido desarrolladas para mi propio flujo de trabajo y se c
 
 ## Catálogo de scripts disponibles
 
-| Script | Descripción | Versión publicada |
-| --- | --- | --- |
-| [Comparar grupo con biblioteca personal](comparar-grupo-con-biblioteca-personal/README.md) | Comparar referencias de una biblioteca de grupo con las de la biblioteca personal. | 1.5 |
-| [Extraer DOI de la vista actual](extraer-doi-vista-actual/README.md) | Extraer los DOI de las referencias de la vista actual de Zotero. | — |
-| [Recuperar abstracts mediante DOI](recuperar-abstracts-mediante-doi/README.md) | Recuperar los resúmenes (abstracts) de referencias a partir de sus DOI. | — |
+| Script | Descripción | Versión | Código fuente |
+| --- | --- | --- | --- |
+| [Comparar grupo con biblioteca personal](comparar-bibliotecas/) | Comparar referencias de una biblioteca de grupo con la biblioteca personal. | 1.5 | [JavaScript](comparar-bibliotecas/comparar-grupo-con-biblioteca-personal.js) |
+| [Extraer DOI de la vista actual](extraer-doi/) | Extraer los DOI de las referencias de la vista actual de Zotero. | — | [JavaScript](extraer-doi/extraer-doi-de-la-vista-actual.js) |
+| [Recuperar abstracts mediante DOI](recuperar-abstracts/) | Recuperar los resúmenes de referencias a partir de sus DOI. | — | [JavaScript](recuperar-abstracts/recuperar-abstracts-mediante-doi.js) |
 
-Cada script dispone de una carpeta propia con el código fuente (`script.js`) y su documentación específica (`README.md`), donde se describen su funcionamiento, requisitos, parámetros, instrucciones de uso y, en su caso, historial de cambios.
+Cada script dispone de una carpeta propia que contiene su código fuente (`.js`) y su documentación específica (`README.md`).
 
 ## Cómo utilizar los scripts
 
