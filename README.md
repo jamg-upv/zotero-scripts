@@ -1,6 +1,5 @@
 # zotero-scripts
-Colección de scripts JavaScript para automatizar tareas y facilitar la gestión de referencias bibliográficas en Zotero.
-
+Colección de scripts JavaScript y herramientas HTML para automatizar tareas y facilitar la gestión de referencias bibliográficas en Zotero y documentos Word con citas.
 Estas herramientas han sido desarrolladas para mi propio flujo de trabajo y se comparten por si pueden resultar útiles a otros usuarios de Zotero.
 
 ## Catálogo de scripts disponibles
@@ -10,6 +9,7 @@ Estas herramientas han sido desarrolladas para mi propio flujo de trabajo y se c
 | [Comparar grupo con biblioteca personal](comparar-bibliotecas/) | Comparar referencias de una biblioteca de grupo con la biblioteca personal. | 1.5 | [JavaScript](comparar-bibliotecas/comparar-grupo-con-biblioteca-personal.js) |
 | [Extraer DOI de la vista actual](extraer-doi/) | Extraer los DOI de las referencias de la vista actual de Zotero. | — | [JavaScript](extraer-doi/extraer-doi-de-la-vista-actual.js) |
 | [Recuperar abstracts mediante DOI](recuperar-abstracts/) | Recuperar los resúmenes de referencias a partir de sus DOI. | — | [JavaScript](recuperar-abstracts/recuperar-abstracts-mediante-doi.js) |
+| [Zotero-DOCX](./zotero-docx) | Enlazar citas en texto plano con Zotero y traducir documentos Word conservando las citas activas y el formato. | 3.0 | [HTML](./zotero-docx/Zotero-DOCX.html) |
 
 Cada script dispone de una carpeta propia que contiene su código fuente (`.js`) y su documentación específica (`README.md`).
 
