@@ -112,7 +112,6 @@ En la copia nueva, las citas conservan inicialmente su aspecto original salvo la
 
 El HTML funciona sin conexión, procesa los archivos en tu equipo y no modifica tu biblioteca. La traducción o revisión se realiza por separado. Antes de enviar un manuscrito a un servicio de IA, comprueba qué datos contiene y si puedes compartirlo. Las marcas cortas no anonimizan el documento.
 
-Para compartir la herramienta en GitHub basta con el HTML y este README. Mantén en privado los documentos, las exportaciones de Zotero y los informes CSV.
 
 ## Limitaciones
 
@@ -126,7 +125,7 @@ Para compartir la herramienta en GitHub basta con el HTML y este README. Mantén
 
 El flujo de enlace de la **3.0** se ha probado con una biblioteca real de Zotero. En la **3.1** se han comparado las propuestas con las de la 3.0 sobre el mismo DOCX, se han probado 64 combinaciones de eliminación en una cita agrupada y se ha ensayado la búsqueda con 16.000 registros simulados.
 
-Las pruebas de la 3.1 incluyen la recuperación de campos, la conservación de estilos, tablas, notas e hipervínculos, la detección de marcas dañadas y la descarga de una copia con eliminaciones sin enlaces nuevos. Se ha comparado la maquetación en LibreOffice y se han probado los controles con una interfaz simulada. Queda por comprobar esta revisión en un navegador de escritorio y con **Actualizar** en Word y Zotero.
+Las pruebas de la 3.1 incluyen la recuperación de campos, la conservación de estilos, tablas, notas e hipervínculos, la detección de marcas dañadas y la descarga de una copia con eliminaciones sin enlaces nuevos. Se ha comparado la maquetación en LibreOffice y se han probado los controles con una interfaz simulada. Se ha comprobado esta revisión en un navegador de escritorio y con **Actualizar** en Word y Zotero.
 
 **Prueba de la 3.1 en Word.** En una copia con dos obras agrupadas, elimina una, pulsa **Deshacer** y comprueba la vista previa. Elimínala de nuevo y descarga el DOCX con la obra restante seleccionada para enlazar. En Word, comprueba con **Añadir/editar cita** y **Actualizar** que permanece la obra correcta con sus páginas. Si la obra eliminada se cita en otro lugar, debe seguir figurando en la bibliografía activa.
 
@@ -169,6 +168,4 @@ Las pruebas de la 3.1 incluyen la recuperación de campos, la conservación de e
 
 Posibles mejoras para futuras versiones.
 
-- Incorporar citas numéricas asociadas a una lista de referencias numerada.
-- Facilitar la selección de citas con formatos poco habituales.
 - Ampliar las pruebas de actualización en distintas versiones de Word y Zotero.
